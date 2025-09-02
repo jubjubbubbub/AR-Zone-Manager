@@ -1,0 +1,23 @@
+public enum ARZone {
+    AlleywayEmpire,
+    FlickerDistrict,
+    GlitterStrip,
+    CondimentCaverns,
+    OddsObservatory,
+    SaltyStrip
+}
+
+public class ARZoneManager : MonoBehaviour {
+    public ARZone currentZone;
+
+    public void EnterZone(ARZone zone) {
+        currentZone = zone;
+        TriggerZoneEffects(zone);
+    }
+
+    void TriggerZoneEffects(ARZone zone) {
+        // Add zone-specific logic here
+    }
+
+    public bool IsInZone(ARZone zone) => currentZone == zone;
+}
